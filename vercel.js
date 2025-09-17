@@ -1,0 +1,5 @@
+echo {^
+ "version": 3,^
+ "builds": [ { "src": "src/index.js", "use": "@vercel/node" } ],^
+ "routes": [ { "src": "/(.*)", "dest": "src/index.js" } ]^
+} > vercel.json
